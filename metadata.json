@@ -1,0 +1,5 @@
+{
+  "name": "ToonAvatar Gen",
+  "description": "Generate 3D Pixar-style cartoon characters from your photos.",
+  "requestFramePermissions": []
+}
